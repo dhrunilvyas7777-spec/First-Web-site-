@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="header.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <i class="fa-brands fa-instagram"></i>
+          Instagram
+        </div>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Login</a>
+        </div>
+
+        <div class="menu-btn" onclick="toggleMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+
+    <!--  product start -->
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Cards</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">       
+</head>
+
+    <main class="product_card_cnt">
+
+        <div class="card">
+            <img class="product-img" src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSEbRjm7PVIgbxq2MYdfrDTk6ItwZaVGCPMwt_RF-jb_HkKJ1Lz-LSf56KWnBqnUNibFAqMxUq0jeXEe-UKK4e4FG9iE0H-NV_Wgg_625m_Tyuo4imUD4jpqg" alt="Cycle">
+            <h3 class="product-name">Mountain Cycle</h3>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img class="product-img" src="https://www.ooberpad.com/cdn/shop/files/SonosAceblack.webp?v=1728990994&width=750" alt="Headphones">
+            <h3 class="product-name">Headphones</h3>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img class="product-img" src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSFpXX3lM7w5VvAlrasOO6unxYx29IQo9FZg9OQvx5I-tJt9iAYG8NfUO3ivJw6uL54j3w8PNcJAnM2E4dosi6jgsTZdOuTYyRxASUoGoF5hjGN5rKC4ZWk0pU" alt="Shoes">
+            <h3 class="product-name">Running Shoes</h3>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+    </main>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>
